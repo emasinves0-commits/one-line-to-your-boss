@@ -5,7 +5,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "You cancelled our 1:1 eleven Fridays in a row, then booked 'Urgent: why do I never hear from you?' for 6:58 tonight — you didn't miss my updates, you declined them.";
+  "You pasted my 1,200-word self-review verbatim as your 'manager feedback' — right down to the typo where I called myself 'indespensable'.";
 
 const MAX_CHARS = 200;
 
