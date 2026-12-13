@@ -7,7 +7,8 @@
 Entry for the make.fun bounty "One Line to Your Boss You'd Never Send".
 
 The program writes one line to `entry.txt` in the output directory: the
-message typed, stared at, and deleted after the eleventh cancelled 1:1.
+message typed, stared at, and deleted after the self-review came back
+verbatim as manager feedback, typo and all.
 
 Run it with Node:
 
